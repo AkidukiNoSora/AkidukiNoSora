@@ -5,7 +5,7 @@
 
 - 原名:夕時雨 更为:武月
 - 🔭 初级程序员
-- 🌱 主要语言: Python ,正在学习Java
+- 🌱 主要语言: Python,Rust正在学习Java
 - 📫 xishiyu93@gmail.com
 - 𝕏  @_Yuushigure
 - ☕️《C语言从精通到弃坑》
